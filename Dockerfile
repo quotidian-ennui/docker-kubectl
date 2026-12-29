@@ -1,6 +1,6 @@
 FROM debian:trixie-20261218-slim@sha256:faa19aad47c2bab02ff384beff2e98af8a452d6a089015a639b502e123d48979 AS downloader
 
-ARG KUBECTL_VERSION=v1.37.4
+ARG KUBECTL_VERSION=v1.38.0
 ARG KUBECTL_URL="https://dl.k8s.io/release/$KUBECTL_VERSION/bin/linux"
 
 RUN \
